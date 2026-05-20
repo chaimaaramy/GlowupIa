@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette GlowUp AI — Rose Gold -->
+    <color name="glowup_primary">#8B2E3E</color>
+    <color name="glowup_accent">#C0445A</color>
+    <color name="glowup_gold">#C9956A</color>
+    <color name="glowup_bg">#FFF9F7</color>
+    <color name="glowup_card_bg">#FFF4F1</color>
+    <color name="glowup_field_border">#E8C9BE</color>
+    <color name="glowup_text_hint">#B09090</color>
+    <color name="glowup_title">#7A2E3A</color>
+    <color name="glowup_divider">#F0DDD8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

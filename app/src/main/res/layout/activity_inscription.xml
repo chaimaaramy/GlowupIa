@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="40dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter"/>
+
+        <!-- Titre GlowUp AI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GlowUp AI"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/glowup_title"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Sous titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Commencez votre GlowUp"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/glowup_title"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Nom complet -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="14dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etNom"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Nom complet"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textPersonName"/>
+        </LinearLayout>
+
+        <!-- Email -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="14dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_dialog_email"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Email"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textEmailAddress"/>
+        </LinearLayout>
+
+        <!-- Mot de passe -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="14dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_lock_lock"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Mot de passe"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textPassword"/>
+        </LinearLayout>
+
+        <!-- Confirmer mot de passe -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="14dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_lock_lock"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Confirmer le mot de passe"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textPassword"/>
+        </LinearLayout>
+
+        <!-- Date de naissance (Modifié pour saisie manuelle) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_today"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etDateNaissance"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Date de naissance (JJ/MM/AAAA)"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:focusable="true"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Conditions d'utilisation -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <CheckBox
+                android:id="@+id/cbConditions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/glowup_primary"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="J'accepte les conditions"
+                android:textSize="13sp"
+                android:textColor="#888888"/>
+        </LinearLayout>
+
+        <!-- Bouton Créer mon compte -->
+        <Button
+            android:id="@+id/btnInscription"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Créer mon Compte"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/glowup_primary"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Séparateur -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/glowup_field_border"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ou s'inscrire avec  " android:textSize="12sp" android:textColor="#888888"/>
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/glowup_field_border"/>
+        </LinearLayout>
+
+        <!-- Boutons sociaux ronds -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <!-- Google -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:layout_marginEnd="16dp"
+                android:elevation="2dp">
+                <ImageView
+                    android:id="@+id/btnGoogle"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/google_logo"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+            <!-- Facebook -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:layout_marginEnd="16dp"
+                android:elevation="2dp">
+                <ImageView
+                    android:id="@+id/btnFacebook"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/download"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+            <!-- Apple -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:elevation="2dp">
+                <ImageView
+                    android:id="@+id/btnApple"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/images"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Lien connexion -->
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Déjà membre ? Se connecter"
+            android:textSize="14sp"
+            android:textColor="@color/glowup_accent"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

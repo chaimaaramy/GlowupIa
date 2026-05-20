@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlowUp AI</string>
+
+    <!-- Camera -->
+    <string name="titre_camera">Analyse faciale</string>
+    <string name="guide_camera">Centrez votre visage dans le cadre</string>
+    <string name="cd_retour">Retour</string>
+    <string name="cd_flash">Flash</string>
+    <string name="cd_galerie">Galerie</string>
+    <string name="cd_capture">Capturer</string>
+    <string name="cd_flip">Retourner caméra</string>
+    <string name="cd_camera_icon">Icône caméra</string>
+    <string name="cd_close">Fermer</string>
+
+    <!-- Tips caméra -->
+    <string name="tip_lumiere">💡 Bonne lumière</string>
+    <string name="tip_expression">😐 Expression neutre</string>
+    <string name="tip_distance">📏 50 cm de distance</string>
+    <string name="tip_lunettes">🚫 Sans lunettes</string>
+
+    <!-- Main -->
+    <string name="subtitle_home">Prête pour votre GlowUp ?</string>
+    <string name="hero_title">Analyse Faciale IA</string>
+    <string name="hero_subtitle">Découvrez vos recommandations\nbeauté personnalisées</string>
+    <string name="btn_analyser">Analyser mon visage</string>
+    <string name="tip_label">Conseil du jour</string>
+    <string name="tip_text">Hydratez votre peau avant l\'analyse pour de meilleurs résultats.</string>
+    <string name="section_features">Ce que vous obtenez</string>
+    <string name="section_historique">Dernières analyses</string>
+    <string name="lien_voir_tout">Voir tout →</string>
+    <string name="empty_historique">Aucune analyse pour le moment.\nLancez votre première analyse !</string>
+    <string name="feat_makeup">Makeup</string>
+    <string name="feat_makeup_sub">Palette sur mesure</string>
+    <string name="feat_coiffure">Coiffure</string>
+    <string name="feat_coiffure_sub">Styles adaptés</string>
+    <string name="feat_teint">Teint</string>
+    <string name="feat_teint_sub">Couleurs idéales</string>
+</resources>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logo"
+            android:layout_marginTop="40dp"
+            android:scaleType="fitCenter"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GlowUp AI"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/glowup_title"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Titre Bienvenue -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bon retour !"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/glowup_title"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Email -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="14dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_dialog_email"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Email"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textEmailAddress"/>
+        </LinearLayout>
+
+        <!-- Mot de passe -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:orientation="horizontal"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="8dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_lock_lock"
+                android:layout_marginEnd="10dp"/>
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Mot de passe"
+                android:textColor="#333333"
+                android:textColorHint="#B09090"
+                android:textSize="15sp"
+                android:background="@null"
+                android:inputType="textPassword"/>
+        </LinearLayout>
+
+        <!-- Mot de passe oublié -->
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mot de passe oublié ?"
+            android:textSize="13sp"
+            android:textColor="@color/glowup_accent"
+            android:layout_gravity="end"
+            android:layout_marginBottom="24dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Bouton Se connecter -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Se connecter"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/glowup_primary"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Séparateur -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="@color/glowup_field_border"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ou continuer avec  "
+                android:textSize="12sp"
+                android:textColor="#888888"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="@color/glowup_field_border"/>
+        </LinearLayout>
+
+        <!-- Boutons sociaux -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="32dp">
+
+            <!-- Google -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:layout_marginEnd="16dp"
+                android:elevation="4dp">
+                <ImageView
+                    android:id="@+id/btnGoogle"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/google_logo"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+            <!-- Facebook -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:layout_marginEnd="16dp"
+                android:elevation="4dp">
+                <ImageView
+                    android:id="@+id/btnFacebook"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/download"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+            <!-- Apple -->
+            <LinearLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/circle_white"
+                android:gravity="center"
+                android:elevation="4dp">
+                <ImageView
+                    android:id="@+id/btnApple"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/images"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Lien inscription -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="40dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nouveau ici ? "
+                android:textSize="14sp"
+                android:textColor="#888888"/>
+            <TextView
+                android:id="@+id/tvInscription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Créer un compte"
+                android:textSize="14sp"
+                android:textColor="@color/glowup_accent"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
