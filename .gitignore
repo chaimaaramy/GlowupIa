@@ -1,0 +1,19 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
